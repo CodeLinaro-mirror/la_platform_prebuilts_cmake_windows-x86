@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<manifest>
+  <remote name="aosp" fetch="https://android.googlesource.com/" review="https://android.googlesource.com/" />
+  <remote name="aospsuperproject" fetch="https://android.googlesource.com/" review="https://android.googlesource.com/" revision="ndk-kokoro-main" />
+  <default revision="master" remote="aosp" sync-j="4" />
+  <superproject name="platform/superproject" remote="aospsuperproject" />
+  <project path="external/android-cmake" name="platform/external/android-cmake" revision="4d84ac860b03594dcf5b5a2544169c7609b82cc3" />
+  <project path="external/cmake" name="platform/external/cmake" revision="9e3c8260ff8d9d31a7202c080dd9c9a716d7f5a8" />
+  <project path="prebuilts/cmake/windows-x86" name="platform/prebuilts/cmake/windows-x86" revision="f6283abb0a655968016437be07d04370fd815e6c" />
+  <project path="prebuilts/ninja/windows-x86" name="platform/prebuilts/ninja/windows-x86" revision="6a71f3a955b8a305d4a936b496751e97332bdaf4" />
+  <project path="prebuilts/python/windows-x86" name="platform/prebuilts/python/windows-x86" revision="06e01277ae8369c2442be4b9793ab04a278b589c" />
+  <project path="toolchain/ndk-kokoro" name="toolchain/ndk-kokoro" revision="f71eb25ea79c56f54b3cdc0f319ac2e7f0efaf1b" />
+</manifest>
